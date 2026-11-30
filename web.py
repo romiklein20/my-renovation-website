@@ -85,7 +85,7 @@ HTML = """
             color: white;
 
             background:
-                linear-gradient(#0008, #0008),
+                linear-gradient(#0003, #0003),
                 url("/static/images/main.jpg")
                 center/cover no-repeat;
         }
